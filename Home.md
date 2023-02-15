@@ -1,4 +1,4 @@
-Welcome to the groupproject-team-1-spacey wiki!
+Welcome to the wiki!
 https://www.geeksforgeeks.org/java-for-loop-with-examples/
 
 https://wiki.python.org/moin/FrontPage
